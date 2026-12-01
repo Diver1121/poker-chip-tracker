@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:18:34.597Z",
+  "generatedAt": "2026-12-01T20:18:34.534Z",
   "customers": [
     {
       "id": "5cba8874-f2c0-47ff-a8d7-dea462f33906",
@@ -884,13 +884,6 @@
       "checked_in_at": null
     },
     {
-      "id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
-      "name": "コウダイ②",
-      "note": "ミライ",
-      "created_at": "2026-09-07T10:28:49.598145+00:00",
-      "checked_in_at": null
-    },
-    {
       "id": "6c1688a2-199e-4493-962e-576f7c52f2e3",
       "name": "モリチョ",
       "note": null,
@@ -944,6 +937,20 @@
       "name": "ユウガ",
       "note": null,
       "created_at": "2026-07-12T21:54:17.194249+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "5d1bdd31-509c-444d-b0a4-763d201ee744",
+      "name": "フィーーッシュ",
+      "note": "APU卒 韓国人",
+      "created_at": "2026-07-12T21:54:14.345942+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "34aaed52-0b68-4d0d-a297-dbd5ba39cc71",
+      "name": "ボンド",
+      "note": null,
+      "created_at": "2026-11-16T12:09:35.989141+00:00",
       "checked_in_at": null
     },
     {
@@ -1003,17 +1010,24 @@
       "checked_in_at": null
     },
     {
-      "id": "5d1bdd31-509c-444d-b0a4-763d201ee744",
-      "name": "フィーーッシュ",
-      "note": "APU卒 韓国人",
-      "created_at": "2026-07-12T21:54:14.345942+00:00",
-      "checked_in_at": "2026-11-30T10:03:14.814+00:00"
+      "id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
+      "name": "フクロウ",
+      "note": "Bar Bloodオーナー カイトくん",
+      "created_at": "2026-07-12T21:54:09.147862+00:00",
+      "checked_in_at": null
     },
     {
       "id": "9a5c1ed0-5b21-457c-8bed-60d799247680",
       "name": "タガメ",
       "note": "ユウお連れ様",
       "created_at": "2026-07-12T21:53:54.536497+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "7a91a1f6-bf9a-4634-a2ec-414be5532694",
+      "name": "ゴリ",
+      "note": "競艇ガチ トリック出禁",
+      "created_at": "2026-07-12T21:53:42.909639+00:00",
       "checked_in_at": null
     },
     {
@@ -1024,18 +1038,11 @@
       "checked_in_at": null
     },
     {
-      "id": "7a91a1f6-bf9a-4634-a2ec-414be5532694",
-      "name": "ゴリ",
-      "note": "競艇ガチ トリック出禁",
-      "created_at": "2026-07-12T21:53:42.909639+00:00",
-      "checked_in_at": "2026-11-30T13:10:32.509+00:00"
-    },
-    {
-      "id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
-      "name": "フクロウ",
-      "note": "Bar Bloodオーナー カイトくん",
-      "created_at": "2026-07-12T21:54:09.147862+00:00",
-      "checked_in_at": "2026-11-30T14:04:53.795+00:00"
+      "id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "name": "コウダイ②",
+      "note": "ミライ",
+      "created_at": "2026-09-07T10:28:49.598145+00:00",
+      "checked_in_at": null
     },
     {
       "id": "759838d5-416f-4b93-ab23-db5a8d49cfe5",
@@ -1077,13 +1084,6 @@
       "name": "ユナ",
       "note": "ノン連れ",
       "created_at": "2026-10-25T14:27:06.420307+00:00",
-      "checked_in_at": null
-    },
-    {
-      "id": "34aaed52-0b68-4d0d-a297-dbd5ba39cc71",
-      "name": "ボンド",
-      "note": null,
-      "created_at": "2026-11-16T12:09:35.989141+00:00",
       "checked_in_at": null
     },
     {
@@ -1549,13 +1549,6 @@
       "checked_in_at": null
     },
     {
-      "id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
-      "name": "ミライ",
-      "note": null,
-      "created_at": "2026-09-07T10:29:02.055039+00:00",
-      "checked_in_at": null
-    },
-    {
       "id": "d18948e1-da26-485b-941b-29048092e7eb",
       "name": "アンパン",
       "note": "ウーパー、エスジー連れ",
@@ -1588,13 +1581,6 @@
       "name": "カラス",
       "note": null,
       "created_at": "2026-09-22T12:58:54.983905+00:00",
-      "checked_in_at": null
-    },
-    {
-      "id": "4db912ad-22c3-4b90-a11e-c6a296aef96d",
-      "name": "リク",
-      "note": "イワタ ミータン連れ",
-      "created_at": "2026-07-12T21:54:19.634882+00:00",
       "checked_in_at": null
     },
     {
@@ -1689,6 +1675,20 @@
       "checked_in_at": null
     },
     {
+      "id": "4db912ad-22c3-4b90-a11e-c6a296aef96d",
+      "name": "リク",
+      "note": "イワタ ミータン連れ",
+      "created_at": "2026-07-12T21:54:19.634882+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "name": "アカサン",
+      "note": "シュトウ②連れ",
+      "created_at": "2026-12-01T12:50:50.319878+00:00",
+      "checked_in_at": null
+    },
+    {
       "id": "b73b074d-ef6a-49e2-986e-f2dc7bdddf3d",
       "name": "シュウト",
       "note": null,
@@ -1714,6 +1714,13 @@
       "name": "ユウヤ",
       "note": "分大生",
       "created_at": "2026-07-12T21:54:18.483155+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
+      "name": "ミライ",
+      "note": null,
+      "created_at": "2026-09-07T10:29:02.055039+00:00",
       "checked_in_at": null
     },
     {
@@ -1885,13 +1892,6 @@
       "checked_in_at": null
     },
     {
-      "id": "65688e31-6098-4457-982f-a4c13fb5c093",
-      "name": "マーボー",
-      "note": "リュウノスケ連れ",
-      "created_at": "2026-08-15T11:33:33.814774+00:00",
-      "checked_in_at": null
-    },
-    {
       "id": "b12adb3a-5275-4285-869d-460208db3dd4",
       "name": "キナコ",
       "note": null,
@@ -1910,13 +1910,6 @@
       "name": "タク",
       "note": "中年男性",
       "created_at": "2026-07-12T21:53:54.920398+00:00",
-      "checked_in_at": null
-    },
-    {
-      "id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
-      "name": "シュウペイ",
-      "note": "ハヤト友人",
-      "created_at": "2026-07-12T21:53:46.820734+00:00",
       "checked_in_at": null
     },
     {
@@ -1974,13 +1967,6 @@
       "note": "佐伯組 ひろぴん友達",
       "created_at": "2026-07-12T21:54:02.975326+00:00",
       "checked_in_at": null
-    },
-    {
-      "id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
-      "name": "セブ",
-      "note": null,
-      "created_at": "2026-07-12T21:53:52.207798+00:00",
-      "checked_in_at": "2026-11-30T10:03:22.013+00:00"
     },
     {
       "id": "8c91ccf6-4061-460f-b5d8-5ab996f996be",
@@ -2109,6 +2095,20 @@
       "checked_in_at": null
     },
     {
+      "id": "65688e31-6098-4457-982f-a4c13fb5c093",
+      "name": "マーボー",
+      "note": "リュウノスケ連れ",
+      "created_at": "2026-08-15T11:33:33.814774+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "name": "シュウペイ",
+      "note": "ハヤト友人",
+      "created_at": "2026-07-12T21:53:46.820734+00:00",
+      "checked_in_at": null
+    },
+    {
       "id": "4f1655f1-1fc5-45f2-a176-51f0f1f937de",
       "name": "マサミツ",
       "note": "宇佐からのバンク系",
@@ -2127,6 +2127,13 @@
       "name": "モト",
       "note": "トリック勢 おじ",
       "created_at": "2026-07-12T21:54:15.790183+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
+      "name": "セブ",
+      "note": null,
+      "created_at": "2026-07-12T21:53:52.207798+00:00",
       "checked_in_at": null
     },
     {
@@ -2162,6 +2169,13 @@
       "name": "タイチャン",
       "note": null,
       "created_at": "2026-07-12T21:53:53.506912+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "name": "アラチン",
+      "note": "シュトウ②連れ",
+      "created_at": "2026-12-01T12:51:21.063383+00:00",
       "checked_in_at": null
     },
     {
@@ -2459,13 +2473,6 @@
       "checked_in_at": null
     },
     {
-      "id": "988439eb-c165-4b7d-ac2c-8f91c1f41381",
-      "name": "ダブリュー",
-      "note": "Jカド ケンケン",
-      "created_at": "2026-07-12T21:53:57.620688+00:00",
-      "checked_in_at": null
-    },
-    {
       "id": "3271b941-acb0-4bf5-8bd6-085181d3738f",
       "name": "ガクマサ",
       "note": null,
@@ -2494,13 +2501,6 @@
       "checked_in_at": null
     },
     {
-      "id": "d01a2a53-ac69-4e16-802e-249d184f9b1e",
-      "name": "キクラゲ",
-      "note": "みずき",
-      "created_at": "2026-07-12T21:53:38.261347+00:00",
-      "checked_in_at": "2026-11-30T10:03:29.811+00:00"
-    },
-    {
       "id": "94dffb3e-9cab-4ca2-8193-b61c04d00ede",
       "name": "ヤス",
       "note": "ドラゴン ヤス テツ スケ コウダイ 5人組",
@@ -2512,6 +2512,13 @@
       "name": "タケ",
       "note": null,
       "created_at": "2026-07-12T21:53:55.727815+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "d01a2a53-ac69-4e16-802e-249d184f9b1e",
+      "name": "キクラゲ",
+      "note": "みずき",
+      "created_at": "2026-07-12T21:53:38.261347+00:00",
       "checked_in_at": null
     },
     {
@@ -2592,6 +2599,13 @@
       "checked_in_at": null
     },
     {
+      "id": "b935e580-866c-4091-bdad-88ea979143da",
+      "name": "ハヤト",
+      "note": "建築",
+      "created_at": "2026-07-12T21:54:06.10924+00:00",
+      "checked_in_at": null
+    },
+    {
       "id": "58d34fae-9b71-4c05-bafd-fba328b38805",
       "name": "ポポ",
       "note": null,
@@ -2603,6 +2617,13 @@
       "name": "ナナミ",
       "note": "琥珀ノア",
       "created_at": "2026-07-12T21:54:03.706896+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "988439eb-c165-4b7d-ac2c-8f91c1f41381",
+      "name": "ダブリュー",
+      "note": "Jカド ケンケン",
+      "created_at": "2026-07-12T21:53:57.620688+00:00",
       "checked_in_at": null
     },
     {
@@ -2659,13 +2680,6 @@
       "name": "タイノジュウチン",
       "note": "タクミ連れ",
       "created_at": "2026-07-12T21:53:53.687661+00:00",
-      "checked_in_at": null
-    },
-    {
-      "id": "b935e580-866c-4091-bdad-88ea979143da",
-      "name": "ハヤト",
-      "note": "建築",
-      "created_at": "2026-07-12T21:54:06.10924+00:00",
       "checked_in_at": null
     },
     {
@@ -2907,13 +2921,6 @@
       "checked_in_at": null
     },
     {
-      "id": "a39659c1-2b3a-4c01-a5eb-4f61a0433e81",
-      "name": "リョウスケ",
-      "note": "キッズ",
-      "created_at": "2026-07-12T21:54:20.748051+00:00",
-      "checked_in_at": "2026-11-30T10:01:41.22+00:00"
-    },
-    {
       "id": "1eed54bb-e6a8-4c17-bb09-8d3be97defd0",
       "name": "ザビエル",
       "note": "パイロットニキ",
@@ -2946,6 +2953,13 @@
       "name": "オクサン",
       "note": null,
       "created_at": "2026-11-08T10:26:05.39464+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "a39659c1-2b3a-4c01-a5eb-4f61a0433e81",
+      "name": "リョウスケ",
+      "note": "キッズ",
+      "created_at": "2026-07-12T21:54:20.748051+00:00",
       "checked_in_at": null
     },
     {
@@ -3327,13 +3341,6 @@
       "checked_in_at": null
     },
     {
-      "id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
-      "name": "レオ",
-      "note": null,
-      "created_at": "2026-10-11T10:27:53.835427+00:00",
-      "checked_in_at": "2026-11-30T11:51:54.281+00:00"
-    },
-    {
       "id": "46da92c5-e4fe-4167-b156-56afb0beab12",
       "name": "リサ",
       "note": null,
@@ -3346,13 +3353,6 @@
       "note": "マエダお連れ様",
       "created_at": "2026-07-12T21:54:16.876335+00:00",
       "checked_in_at": null
-    },
-    {
-      "id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
-      "name": "バーシー",
-      "note": "ショウノ2人組トリックでポーカー覚えた 朝野弟子",
-      "created_at": "2026-07-12T21:54:05.310744+00:00",
-      "checked_in_at": "2026-11-30T13:03:02.391+00:00"
     },
     {
       "id": "b92fe27f-580e-4ea2-b9f1-6dae810cb7af",
@@ -3499,6 +3499,20 @@
       "name": "ジツ",
       "note": "ヒカ ジツ 2人組",
       "created_at": "2026-07-12T21:53:45.435648+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "name": "バーシー",
+      "note": "ショウノ2人組トリックでポーカー覚えた 朝野弟子",
+      "created_at": "2026-07-12T21:54:05.310744+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "name": "レオ",
+      "note": null,
+      "created_at": "2026-10-11T10:27:53.835427+00:00",
       "checked_in_at": null
     },
     {
@@ -4314,13 +4328,6 @@
       "checked_in_at": null
     },
     {
-      "id": "c18cb7a8-1b6d-4c65-a653-6b10efa70abf",
-      "name": "シュトウ②",
-      "note": "ブルーノ、シュトウ 2人組",
-      "created_at": "2026-07-12T21:54:35.197356+00:00",
-      "checked_in_at": null
-    },
-    {
       "id": "94abaca7-b51a-4130-9ef0-b0d86034bce7",
       "name": "アダチ②",
       "note": "ウエノ、イシハラ友人",
@@ -4416,6 +4423,13 @@
       "name": "ライト",
       "note": "チキン連れ",
       "created_at": "2026-10-14T10:23:50.310079+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "c18cb7a8-1b6d-4c65-a653-6b10efa70abf",
+      "name": "シュトウ②",
+      "note": "ブルーノ、シュトウ 2人組",
+      "created_at": "2026-07-12T21:54:35.197356+00:00",
       "checked_in_at": null
     },
     {
@@ -4888,13 +4902,6 @@
       "checked_in_at": null
     },
     {
-      "id": "f8a7e85d-f9f8-4a64-ac42-0ee98e2dcbe4",
-      "name": "コウダイ",
-      "note": "ドラゴン ヤス テツ スケ コウダイ 5人組",
-      "created_at": "2026-07-12T21:54:26.858766+00:00",
-      "checked_in_at": null
-    },
-    {
       "id": "019ac65f-4f6c-40a3-8675-69881e474b08",
       "name": "ハル(一度キリ)",
       "note": null,
@@ -4941,6 +4948,13 @@
       "name": "シマエタ",
       "note": "アサイー店長",
       "created_at": "2026-11-10T13:32:26.772333+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "f8a7e85d-f9f8-4a64-ac42-0ee98e2dcbe4",
+      "name": "コウダイ",
+      "note": "ドラゴン ヤス テツ スケ コウダイ 5人組",
+      "created_at": "2026-07-12T21:54:26.858766+00:00",
       "checked_in_at": null
     },
     {
@@ -5021,13 +5035,6 @@
       "checked_in_at": null
     },
     {
-      "id": "e3371ccb-2b02-459f-9d6c-a784f55c4ac4",
-      "name": "ダイバー",
-      "note": null,
-      "created_at": "2026-10-18T12:54:19.887223+00:00",
-      "checked_in_at": "2026-11-30T10:02:12.776+00:00"
-    },
-    {
       "id": "9459c403-b971-4a44-a401-6b5037653841",
       "name": "オタケ",
       "note": "モッチュリン連れ",
@@ -5039,6 +5046,20 @@
       "name": "ジュン②",
       "note": "CLUB ZERO",
       "created_at": "2026-08-24T12:10:33.985578+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "e3371ccb-2b02-459f-9d6c-a784f55c4ac4",
+      "name": "ダイバー",
+      "note": null,
+      "created_at": "2026-10-18T12:54:19.887223+00:00",
+      "checked_in_at": null
+    },
+    {
+      "id": "dfe6d0ec-55e7-41ed-b6d9-29b4c9820f54",
+      "name": "ショウ②",
+      "note": null,
+      "created_at": "2026-07-12T21:54:28.94296+00:00",
       "checked_in_at": null
     },
     {
@@ -5081,13 +5102,6 @@
       "name": "ディースケ②",
       "note": null,
       "created_at": "2026-11-20T14:19:01.501481+00:00",
-      "checked_in_at": null
-    },
-    {
-      "id": "dfe6d0ec-55e7-41ed-b6d9-29b4c9820f54",
-      "name": "ショウ②",
-      "note": null,
-      "created_at": "2026-07-12T21:54:28.94296+00:00",
       "checked_in_at": null
     },
     {
@@ -5263,7 +5277,7 @@
       "name": "クローバー",
       "note": "タクミ連れ",
       "created_at": "2026-07-12T21:53:40.155434+00:00",
-      "checked_in_at": "2026-11-30T11:49:21.474+00:00"
+      "checked_in_at": null
     },
     {
       "id": "8a0bd92b-935a-4b7b-a190-c28f0cb23560",
@@ -70994,15 +71008,6 @@
       "game": "blackjack"
     },
     {
-      "id": "695a91d8-df6a-4b00-a5c3-346d88cb5196",
-      "customer_id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
-      "denomination_id": null,
-      "category": "table_out",
-      "quantity": 371,
-      "created_at": "2026-11-02T14:59:00+00:00",
-      "game": "poker"
-    },
-    {
       "id": "32e19ee4-b41b-4f33-a4c5-365b7eeba45e",
       "customer_id": "e9a61023-c840-44e3-845f-2f7766be499e",
       "denomination_id": null,
@@ -77843,15 +77848,6 @@
       "game": "blackjack"
     },
     {
-      "id": "636a0adf-9543-42c8-be7d-78cbfe41a170",
-      "customer_id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
-      "denomination_id": null,
-      "category": "table_out",
-      "quantity": 333,
-      "created_at": "2026-11-27T11:40:28.719+00:00",
-      "game": "poker"
-    },
-    {
       "id": "dbf7f7ab-c1a3-47b3-bc86-d37dda91ae93",
       "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
       "denomination_id": "3355c74f-51ed-4392-ac82-34bc36a33ebf",
@@ -79301,6 +79297,24 @@
       "game": null
     },
     {
+      "id": "404333a1-bb9d-448e-a036-aaa1c975283d",
+      "customer_id": "5d1bdd31-509c-444d-b0a4-763d201ee744",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 3,
+      "created_at": "2026-12-01T12:08:43.296722+00:00",
+      "game": null
+    },
+    {
+      "id": "7e206e1d-7c0e-4587-81e2-ce9160e387e8",
+      "customer_id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 1547,
+      "created_at": "2026-12-01T13:21:00+00:00",
+      "game": "poker"
+    },
+    {
       "id": "0e974c27-dc82-41c7-bab1-19b848f53c22",
       "customer_id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
       "denomination_id": null,
@@ -79544,6 +79558,15 @@
       "game": "poker"
     },
     {
+      "id": "5276cb66-9ece-466c-a6c5-f8ea3e2cc8bb",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 3000,
+      "created_at": "2026-12-01T10:03:22.066+00:00",
+      "game": "blackjack"
+    },
+    {
       "id": "845a0712-485a-4d84-b819-9e809ff9b881",
       "customer_id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
       "denomination_id": null,
@@ -79562,6 +79585,132 @@
       "game": "poker"
     },
     {
+      "id": "b2dc629f-9818-40df-a12d-078b03a782fd",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": "6bdbdc0b-f103-47dd-bf9a-29b7386052ae",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T12:51:43.745+00:00",
+      "game": null
+    },
+    {
+      "id": "243508b7-bc56-4c66-beb9-09ef53e14e9c",
+      "customer_id": "3054a344-a041-4de7-afa9-3743d176d4de",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 290,
+      "created_at": "2026-12-01T10:03:46.72+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "d5ca1a8b-c362-4027-8d89-8c3a495df991",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": "3355c74f-51ed-4392-ac82-34bc36a33ebf",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T10:54:05.319+00:00",
+      "game": null
+    },
+    {
+      "id": "2545715f-1a31-4ad8-83bb-e1a788abfe19",
+      "customer_id": "dfe6d0ec-55e7-41ed-b6d9-29b4c9820f54",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T11:02:12.328+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "6cf90672-a1fe-4cd9-9db9-cfead28ce6e0",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T12:51:43.745+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "5ec1af62-c59e-4e70-88ed-e7bb3e3bd4f9",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 3000,
+      "created_at": "2026-12-01T10:03:22.066+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "4440acd6-da9d-4518-8461-48c79f05c1b0",
+      "customer_id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1500,
+      "created_at": "2026-12-01T11:34:32.199+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "45198d19-b17b-4b36-928c-2b44f4cd0b1e",
+      "customer_id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "denomination_id": "6bdbdc0b-f103-47dd-bf9a-29b7386052ae",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T12:51:53.964+00:00",
+      "game": null
+    },
+    {
+      "id": "d248cdc8-af31-425f-9c5b-d8c44e3356a6",
+      "customer_id": "b935e580-866c-4091-bdad-88ea979143da",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 7,
+      "created_at": "2026-12-01T12:08:43.327469+00:00",
+      "game": null
+    },
+    {
+      "id": "5f9b369b-ae3c-4057-b704-51cf9f55f94c",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 3000,
+      "created_at": "2026-12-01T11:04:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "08f5d2bb-1387-45a9-a21c-e160bec440ee",
+      "customer_id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T12:51:53.964+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "65bb40a6-c0fe-4536-ae39-c49893d32038",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T12:59:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "f5f0819a-65b3-46dd-99a9-5f30b4656a49",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": "3355c74f-51ed-4392-ac82-34bc36a33ebf",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T11:01:00+00:00",
+      "game": null
+    },
+    {
+      "id": "34eda44b-f68e-46a3-8297-baad6928d3eb",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 600,
+      "created_at": "2026-12-01T10:54:05.319+00:00",
+      "game": "poker"
+    },
+    {
       "id": "1666493b-e938-49a5-aec4-034e14bd8a8c",
       "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
       "denomination_id": null,
@@ -79571,12 +79720,534 @@
       "game": "poker"
     },
     {
+      "id": "7d1e0ed2-fd70-43a8-bceb-144ab533bcd0",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 3000,
+      "created_at": "2026-12-01T11:39:00+00:00",
+      "game": "blackjack"
+    },
+    {
       "id": "ee2a3a1a-e7bb-454e-96a7-d8bea3898830",
       "customer_id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
       "denomination_id": null,
       "category": "table_out",
       "quantity": 300,
       "created_at": "2026-11-30T14:34:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "5865cae9-6c1c-4910-8e12-588cb292ad8c",
+      "customer_id": "4db912ad-22c3-4b90-a11e-c6a296aef96d",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T11:54:32.054+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "1552578b-6f70-421e-9cf8-e4811f51fb73",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 126,
+      "created_at": "2026-12-01T12:18:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "9574f9d3-b031-4b99-b107-4a53d678e74f",
+      "customer_id": "988439eb-c165-4b7d-ac2c-8f91c1f41381",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T11:54:19.65+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "87aea384-8948-4776-a22a-5ddfc48dbaab",
+      "customer_id": "5d1bdd31-509c-444d-b0a4-763d201ee744",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1500,
+      "created_at": "2026-12-01T11:57:14.774+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "c4f7af36-c5a6-4e6c-a33e-741ec9e7ff23",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 2000,
+      "created_at": "2026-12-01T11:54:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "c4c14915-6223-4c19-8ce7-b7998ead7702",
+      "customer_id": "3054a344-a041-4de7-afa9-3743d176d4de",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 1700,
+      "created_at": "2026-12-01T12:27:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "c66fc82c-5847-4574-bd0c-81412f9b3ae1",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 2000,
+      "created_at": "2026-12-01T12:52:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "59de7379-153d-46d4-af35-e11ef264b89c",
+      "customer_id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
+      "denomination_id": null,
+      "category": "cash_entry",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:14:02.808784+00:00",
+      "game": null
+    },
+    {
+      "id": "ba74e02f-1650-4acf-918a-8d7bbc881b3c",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": null,
+      "category": "cash_entry",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:19:56.322589+00:00",
+      "game": null
+    },
+    {
+      "id": "469d20b8-c4b8-4ad1-bbbd-bfbf43a785f0",
+      "customer_id": "988439eb-c165-4b7d-ac2c-8f91c1f41381",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T12:39:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "16bda020-1438-451a-b2fa-b178f17bee9b",
+      "customer_id": "c18cb7a8-1b6d-4c65-a653-6b10efa70abf",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T12:41:31.356+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "06af2d57-b26f-4711-9efd-b3d597dcc026",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 9000,
+      "created_at": "2026-12-01T12:13:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "47e68197-a0ae-4514-add1-e7df9a5a01bd",
+      "customer_id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
+      "denomination_id": null,
+      "category": "cash_entry",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:14:02.788144+00:00",
+      "game": null
+    },
+    {
+      "id": "4fcfd717-ea05-43c0-92ae-74bd0ce9d142",
+      "customer_id": "9abe3abb-67a9-477c-ade7-a9e39db818ea",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T12:15:35.394979+00:00",
+      "game": null
+    },
+    {
+      "id": "ffcc1f25-d486-49d2-a9c0-d5fc872e7a71",
+      "customer_id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T12:08:42.893508+00:00",
+      "game": null
+    },
+    {
+      "id": "9294efe8-68f9-46d3-8c09-d0dde08e02f7",
+      "customer_id": "988439eb-c165-4b7d-ac2c-8f91c1f41381",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 544,
+      "created_at": "2026-12-01T13:14:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "d81b3201-ca1f-48df-a814-9bcd58c07f80",
+      "customer_id": "4db912ad-22c3-4b90-a11e-c6a296aef96d",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 1280,
+      "created_at": "2026-12-01T13:14:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "f15503ed-4ae1-4777-af2d-22435b497ce8",
+      "customer_id": "b935e580-866c-4091-bdad-88ea979143da",
+      "denomination_id": "22d88b39-cfab-478d-a5cf-81644d189c60",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:20:48.106035+00:00",
+      "game": null
+    },
+    {
+      "id": "234a8f61-ec1e-4866-972e-5243efcc9567",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": null,
+      "category": "cash_entry",
+      "quantity": 2,
+      "created_at": "2026-12-01T12:08:42.555688+00:00",
+      "game": null
+    },
+    {
+      "id": "4b76006a-ed5f-4f85-bab7-539462cf1603",
+      "customer_id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "denomination_id": "22d88b39-cfab-478d-a5cf-81644d189c60",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:20:47.606207+00:00",
+      "game": null
+    },
+    {
+      "id": "31d87198-4ab2-477f-b6db-e9b60691cc73",
+      "customer_id": "5921d6d2-62e4-467b-8d82-677ac9f7250d",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T13:28:29.125+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "426cadd3-c227-4286-bd8e-74bffa0c261b",
+      "customer_id": "34aaed52-0b68-4d0d-a297-dbd5ba39cc71",
+      "denomination_id": null,
+      "category": "cash_entry",
+      "quantity": 1,
+      "created_at": "2026-12-01T12:29:30.425932+00:00",
+      "game": null
+    },
+    {
+      "id": "d742784e-8bff-43d0-9be6-352cc36e24e2",
+      "customer_id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
+      "denomination_id": "22d88b39-cfab-478d-a5cf-81644d189c60",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:22:37.134593+00:00",
+      "game": null
+    },
+    {
+      "id": "02d82a75-e63e-4de5-80ea-cd6d87712496",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 2,
+      "created_at": "2026-12-01T12:08:43.244244+00:00",
+      "game": null
+    },
+    {
+      "id": "65ceeaad-9acb-4697-b7c4-d5b758196b78",
+      "customer_id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "denomination_id": "df47490c-71ef-40fd-8f5c-375f05b6edc5",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:43:00+00:00",
+      "game": null
+    },
+    {
+      "id": "3b9a3585-9277-446d-bc93-402beb796731",
+      "customer_id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T13:43:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "8952500f-cb86-4f7a-971a-3b9700b7b306",
+      "customer_id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:20:47.502709+00:00",
+      "game": null
+    },
+    {
+      "id": "36c901da-9a64-42a8-a25c-2907b8080eb5",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 2,
+      "created_at": "2026-12-01T12:08:43.660117+00:00",
+      "game": null
+    },
+    {
+      "id": "064a4fe4-869e-4981-a6ef-a12dd10afbb4",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 663,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "e71285ee-e7dc-4fa0-b3ad-40a81e4aac51",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 2000,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "5df320f8-10c6-4836-a368-a452308ec274",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": "6bdbdc0b-f103-47dd-bf9a-29b7386052ae",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": null
+    },
+    {
+      "id": "9fc58add-778c-4e32-8f78-be8abf127f4d",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T14:20:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "60313b40-026e-434f-8cbd-099e82db4365",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T14:21:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "0d44f965-3adb-43c3-8c57-11fc4879d7b3",
+      "customer_id": "65688e31-6098-4457-982f-a4c13fb5c093",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 3000,
+      "created_at": "2026-12-01T14:25:32+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "5e5dc979-0bf9-447d-b97b-c51588bc9205",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1000,
+      "created_at": "2026-12-01T14:25:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "11e5819d-0d07-45d5-a394-85cc5da7085a",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 126,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "8715d002-c9cb-44fb-afa6-d7d941e3c5d8",
+      "customer_id": "c18cb7a8-1b6d-4c65-a653-6b10efa70abf",
+      "denomination_id": "3355c74f-51ed-4392-ac82-34bc36a33ebf",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": null
+    },
+    {
+      "id": "91d1b259-a035-4a80-8bba-df4c0a664a03",
+      "customer_id": "c18cb7a8-1b6d-4c65-a653-6b10efa70abf",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "884ffb51-204e-4d05-9008-8ed12b1b5193",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "7f84670c-c532-4b3e-88a8-77400aa19ce6",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1500,
+      "created_at": "2026-12-01T13:55:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "16d92db3-7ccb-475a-976f-3d58b7addc97",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": "6bdbdc0b-f103-47dd-bf9a-29b7386052ae",
+      "category": "purchase",
+      "quantity": 1,
+      "created_at": "2026-12-01T14:15:00+00:00",
+      "game": null
+    },
+    {
+      "id": "813c4cbf-d339-47ae-b7cc-1ee6071e6877",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 1500,
+      "created_at": "2026-12-01T15:19:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "ea862c08-86f6-4d84-aaa6-2e21716829f4",
+      "customer_id": "5d1bdd31-509c-444d-b0a4-763d201ee744",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 5635,
+      "created_at": "2026-12-01T15:45:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "c6ad4a7b-73ec-402e-a055-fd96ceeaadba",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 6000,
+      "created_at": "2026-12-01T16:03:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "32456f7d-99a9-45ae-a1ba-87435f66fda6",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 0,
+      "created_at": "2026-12-01T16:03:00+00:00",
+      "game": "blackjack"
+    },
+    {
+      "id": "5cdef852-85be-49a1-adab-0f315e1d2101",
+      "customer_id": "dfe6d0ec-55e7-41ed-b6d9-29b4c9820f54",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 1603,
+      "created_at": "2026-12-01T15:45:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "29d511bc-3d45-4e5d-addc-a2c8933bb934",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 450,
+      "created_at": "2026-12-01T15:45:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "2949ae96-0ad1-45a6-a591-de19f6be7fa1",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "denomination_id": null,
+      "category": "table_out",
+      "quantity": 500,
+      "created_at": "2026-12-01T15:45:00+00:00",
+      "game": "poker"
+    },
+    {
+      "id": "930e7cb2-53bc-4a59-bcd7-c4f8c1a81f47",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "denomination_id": "22d88b39-cfab-478d-a5cf-81644d189c60",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:54:59.639742+00:00",
+      "game": null
+    },
+    {
+      "id": "4eb02aab-3d0c-4aa8-890c-44af83a67949",
+      "customer_id": "34aaed52-0b68-4d0d-a297-dbd5ba39cc71",
+      "denomination_id": "22d88b39-cfab-478d-a5cf-81644d189c60",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T13:16:14.025352+00:00",
+      "game": null
+    },
+    {
+      "id": "d78263b1-2d71-4e71-b805-40da3e332512",
+      "customer_id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
+      "denomination_id": "58ef46c2-4d7a-4ffe-8c03-0987c298eb40",
+      "category": "tournament",
+      "quantity": 1,
+      "created_at": "2026-12-01T16:16:17.059334+00:00",
+      "game": null
+    },
+    {
+      "id": "0105251d-7c69-4827-906a-c4cf2d6e0b05",
+      "customer_id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
+      "denomination_id": null,
+      "category": "cash_entry",
+      "quantity": 1,
+      "created_at": "2026-12-01T16:25:23.253292+00:00",
+      "game": null
+    },
+    {
+      "id": "97df724a-46cd-4a1c-aaf6-93715eb0c0d0",
+      "customer_id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
+      "denomination_id": null,
+      "category": "prize",
+      "quantity": 350,
+      "created_at": "2026-12-01T14:51:54.651578+00:00",
+      "game": null
+    },
+    {
+      "id": "2a5e709f-6a38-4a81-8cd5-1d536c488e0a",
+      "customer_id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
+      "denomination_id": null,
+      "category": "prize",
+      "quantity": 630,
+      "created_at": "2026-12-01T16:25:54.446385+00:00",
+      "game": null
+    },
+    {
+      "id": "13cfbdde-a524-41c1-9ebb-ce9c75a51192",
+      "customer_id": "9abe3abb-67a9-477c-ade7-a9e39db818ea",
+      "denomination_id": null,
+      "category": "prize",
+      "quantity": 2190,
+      "created_at": "2026-12-01T16:40:00.559379+00:00",
+      "game": null
+    },
+    {
+      "id": "16a860aa-33d0-4124-aec7-479ce8a1f272",
+      "customer_id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "denomination_id": null,
+      "category": "prize",
+      "quantity": 1100,
+      "created_at": "2026-12-01T16:40:00.558443+00:00",
+      "game": null
+    },
+    {
+      "id": "01d6e9bd-365e-4d1c-a18a-a80030015a18",
+      "customer_id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "denomination_id": null,
+      "category": "table_in",
+      "quantity": 3215,
+      "created_at": "2026-12-01T16:40:00+00:00",
       "game": "poker"
     }
   ],
@@ -90870,6 +91541,106 @@
       "id": "730f7cad-d27a-4fa0-ac7c-3463619456bb",
       "customer_id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
       "checked_in_at": "2026-11-30T14:04:53.795+00:00"
+    },
+    {
+      "id": "73ebc58d-6e50-403a-9b2a-64fd45716d55",
+      "customer_id": "6728ffc0-5bc5-41cf-aec3-21d266e5050a",
+      "checked_in_at": "2026-12-01T10:03:22.066+00:00"
+    },
+    {
+      "id": "ca583d54-2e50-4a45-aa01-0ab6ddc3b8cc",
+      "customer_id": "3054a344-a041-4de7-afa9-3743d176d4de",
+      "checked_in_at": "2026-12-01T10:03:46.72+00:00"
+    },
+    {
+      "id": "1d8b2637-c66a-4ec7-84f0-716971cb41fa",
+      "customer_id": "21cee8ec-df25-4163-ac4c-f9f01c3f4566",
+      "checked_in_at": "2026-12-01T10:54:05.319+00:00"
+    },
+    {
+      "id": "e2706106-11bb-44a4-806a-a860afa552cf",
+      "customer_id": "dfe6d0ec-55e7-41ed-b6d9-29b4c9820f54",
+      "checked_in_at": "2026-12-01T11:02:12.328+00:00"
+    },
+    {
+      "id": "d1d934b4-477f-4b99-ab77-0eaed29cc10d",
+      "customer_id": "fae4a025-d30d-4a80-86e1-be5ab4f64f9b",
+      "checked_in_at": "2026-12-01T11:34:32.199+00:00"
+    },
+    {
+      "id": "e3c749a3-c37c-4d99-adc7-a760369919cc",
+      "customer_id": "cb2cfed6-cdd9-4a6f-b800-feaa9b4f16e7",
+      "checked_in_at": "2026-12-01T11:39:19.201+00:00"
+    },
+    {
+      "id": "f2ac57d8-2713-4d23-aca8-727fd667fe24",
+      "customer_id": "b935e580-866c-4091-bdad-88ea979143da",
+      "checked_in_at": "2026-12-01T11:40:41.417+00:00"
+    },
+    {
+      "id": "3d089124-103b-4fb5-9202-642716f8a277",
+      "customer_id": "988439eb-c165-4b7d-ac2c-8f91c1f41381",
+      "checked_in_at": "2026-12-01T11:54:19.65+00:00"
+    },
+    {
+      "id": "3829c3c2-a910-41a8-a440-663435f2603c",
+      "customer_id": "4db912ad-22c3-4b90-a11e-c6a296aef96d",
+      "checked_in_at": "2026-12-01T11:54:32.054+00:00"
+    },
+    {
+      "id": "ec0530f0-fe33-4fb0-9158-a5f3eacf97b5",
+      "customer_id": "23e9de68-2ad0-4320-a2b6-7115eb8497f1",
+      "checked_in_at": "2026-12-01T11:57:06.233+00:00"
+    },
+    {
+      "id": "469ec336-61bf-4c4b-8c47-97393852d678",
+      "customer_id": "5d1bdd31-509c-444d-b0a4-763d201ee744",
+      "checked_in_at": "2026-12-01T11:57:14.774+00:00"
+    },
+    {
+      "id": "9e0bace8-099e-4ae8-9845-57d7c88fee16",
+      "customer_id": "9abe3abb-67a9-477c-ade7-a9e39db818ea",
+      "checked_in_at": "2026-12-01T12:14:43.803+00:00"
+    },
+    {
+      "id": "2b8f6164-24f3-48d9-9ba5-bbcf87c76c6a",
+      "customer_id": "34aaed52-0b68-4d0d-a297-dbd5ba39cc71",
+      "checked_in_at": "2026-12-01T12:27:53+00:00"
+    },
+    {
+      "id": "72215ca7-570f-4ec6-a67f-60b641962601",
+      "customer_id": "c18cb7a8-1b6d-4c65-a653-6b10efa70abf",
+      "checked_in_at": "2026-12-01T12:41:31.356+00:00"
+    },
+    {
+      "id": "ae468282-4129-44f8-b442-56d361129f76",
+      "customer_id": "8a990483-1a4f-4ddf-94cc-420d9eb3f774",
+      "checked_in_at": "2026-12-01T12:51:43.745+00:00"
+    },
+    {
+      "id": "d9b07ec3-5206-4a9d-91e9-3200ff44297f",
+      "customer_id": "b521ca44-c92a-498f-aa93-b6c35f95dd64",
+      "checked_in_at": "2026-12-01T12:51:53.964+00:00"
+    },
+    {
+      "id": "aec212e9-7907-4f98-8617-d0af7791e148",
+      "customer_id": "52bc3347-0fc8-41ef-bf4b-e9957621de46",
+      "checked_in_at": "2026-12-01T13:02:22.202+00:00"
+    },
+    {
+      "id": "0195d97c-4936-44d0-9719-5f894f04c66c",
+      "customer_id": "7a91a1f6-bf9a-4634-a2ec-414be5532694",
+      "checked_in_at": "2026-12-01T13:02:30.684+00:00"
+    },
+    {
+      "id": "990db239-8915-42f1-a1b7-d6334bad9128",
+      "customer_id": "11ff6c58-d209-4fac-b4ad-118c451f28db",
+      "checked_in_at": "2026-12-01T13:18:47.937+00:00"
+    },
+    {
+      "id": "3e45cc15-c503-4596-88a6-213877e352c8",
+      "customer_id": "5921d6d2-62e4-467b-8d82-677ac9f7250d",
+      "checked_in_at": "2026-12-01T13:28:29.125+00:00"
     }
   ],
   "chat_messages": [
@@ -115447,8 +116218,8 @@
   "shop_settings": [
     {
       "id": true,
-      "last_closed_at": "2026-11-29T16:48:35.118+00:00",
-      "previous_closed_at": "2026-11-28T15:52:34.426+00:00",
+      "last_closed_at": "2026-12-01T16:41:32.061+00:00",
+      "previous_closed_at": "2026-12-01T09:53:22.07+00:00",
       "close_undoable": true
     }
   ]
